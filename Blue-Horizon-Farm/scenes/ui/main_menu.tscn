@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c7cwqtiew7a7v"]
+
+[ext_resource type="Theme" uid="uid://rhcgh2v8xs3h" path="res://scenes/ui/game_theme.tres" id="1_fe2o3"]
+[ext_resource type="Script" uid="uid://byf7ifq511bsa" path="res://scenes/ui/main_menu.gd" id="2_1g8jr"]
+
+[node name="MainMenu" type="Control" unique_id=2117047256]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_fe2o3")
+script = ExtResource("2_1g8jr")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1951083306]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.33397928, 0.58939284, 0.9297391, 1)
+
+[node name="CenterContainer" type="ColorRect" parent="." unique_id=1286479245]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.2122095, 2.7209675)
+color = Color(1, 1, 1, 0)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1987785125]
+layout_mode = 0
+offset_left = 264.44153
+offset_top = 111.72497
+offset_right = 586.4415
+offset_bottom = 232.72498
+
+[node name="Tittle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=903938831]
+layout_mode = 2
+text = "Blue Horizon Farm"
+
+[node name="PlayButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=160748870]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Jogar"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=721514151]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Sair"
